@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Analyse Étudiants</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="container">
+        
+        <header>
+    <h1>Suivi de Progression & Analyse</h1>
+    <p>Vue d'ensemble de la promotion Data 2026</p>
+    <a href="notebook.html" target="_blank" class="btn-notebook">
+        📄 Consulter le Notebook (Code & Détails)
+    </a>
+</header>
+
+        <div class="kpi-container">
+            <div class="kpi-card highlight">
+                <h3>Moyenne Promo</h3>
+                <div class="value">42.4%</div>
+                <div class="trend">↗ +12 pts vs J1</div>
+            </div>
+            <div class="kpi-card">
+                <h3>Taux d'utilisation IA</h3>
+                <div class="value">93%</div>
+                <div class="sub-text">Outil intégré au flux de travail</div>
+            </div>
+        </div>
+
+        <div class="charts-grid">
+            
+            <div class="chart-card hero">
+                <div class="card-header">
+                    <h3>📈 Dynamique de Progression</h3>
+                    <span class="badge">Encourageant</span>
+                </div>
+                <div class="img-container large-view">
+                    <img src="images/chart_evolution.png" alt="Graphique Evolution">
+                </div>
+                <p class="description">
+                    <strong>Une évolution logique :</strong> On observe un déclic majeur entre le Test 1 et le Test 2. L'évolution devient plus modérée ensuite, ce qui est classique dans une courbe d'apprentissage.
+                    <br><em>Le mot du formateur :</em> Ne lâchez rien ! Même si vous avez l'impression de stagner, le graphique prouve que le progrès est constant.
+                </p>
+            </div>
+
+            <div class="chart-card hero">
+                <div class="card-header">
+                    <h3>🔍 Segmentation des Profils</h3>
+                    <span class="badge">Analyse</span>
+                </div>
+                <div class="img-container large-view">
+                    <img src="images/chart_clusters.png" alt="Graphique Clusters">
+                </div>
+                <p class="description">
+                    L'analyse croisée révèle des groupes distincts. 
+                    Si les temps courts associés à de forts résultats (Haut-Gauche) peuvent paraître <strong>suspects</strong>, la zone "Rapide & Faible" est sans doute due à des erreurs de manipulation ou de la précipitation. 
+                    L'objectif est de ramener tout le monde vers la zone "Performante" (Haut-Droite).
+                </p>
+            </div>
+
+            <div class="chart-card">
+                <h3>⏱️ Impact du Temps de Réflexion</h3>
+                <div class="img-container">
+                    <img src="images/chart_correlation.png" alt="Graphique Corrélation">
+                </div>
+                <p class="description">
+                    Prendre le temps d'analyser porte ses fruits : la ligne de régression montre que la note augmente avec le temps passé. 
+                    Les points qui s'écartent de la ligne indiquent soit une difficulté (temps long sans résultat), soit une anomalie potentielle (réussite trop rapide).
+                </p>
+            </div>
+
+            <div class="chart-card">
+                <h3>📚 Forces & Faiblesses (Contextuel)</h3>
+                <div class="img-container">
+                    <img src="images/chart_themes.png" alt="Graphique Thèmes">
+                </div>
+                <p class="description">
+                    Résultats cohérents avec le calendrier : le <strong>SQL</strong> est très bien réussi (cours récent), tandis que <strong>Docker</strong> apparaît plus bas, ce qui est normal pour une première approche sans pratique approfondie. Pas d'inquiétude à ce stade !
+                </p>
+            </div>
+
+        </div>
+
+        <footer>
+            Projet Data Analysis - Généré le 29/01/2026
+        </footer>
+
+    </div>
+
+</body>
+</html>
